@@ -5,10 +5,10 @@
 
 ## Team Members (with Roles)
 
-1. **Akshanya S** – Role / Responsibility  
-2. **Krishna Jayakumar** – Role / Responsibility  
-3. **Sanjana S** – Role / Responsibility  
-4. **Yaksh Chauhan** – Role / Responsibility  
+1. **Akshanya S** – Phase 1- class identifying, Phase 2-sequence diagram, Phase 3- Hostel System class
+2. **Krishna Jayakumar** –  Phase 1- class identifying, Phase 2-Use Case diagram, Phase 3- Complaint class
+3. **Sanjana S** – Phase 1- class identifying, Phase 2-class diagram, Phase 3- User class, Warden class, Student class 
+4. **Yaksh Chauhan** – Phase 1- class identifying, Phase 2-Use Case diagram, Phase 3- Room class, Main
 
 ---
 
