@@ -14,8 +14,6 @@
 
 ## Problem Description
 
-## Problem Description
-
 Managing hostel operations manually in universities is often inefficient, time-consuming, and prone to errors. Traditional paper-based or semi-digital systems make it difficult to track room allocations, monitor fee payments, handle student complaints, and maintain up-to-date occupancy records.
 
 Students may face delays in room allotment, lack transparency in fee/payment status, and struggle to track complaint resolutions. Similarly, hostel administrators and wardens may find it challenging to manage large volumes of student records, room assignments, and maintenance requests efficiently.
